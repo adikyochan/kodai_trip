@@ -17,9 +17,9 @@ export const BrutalistButton: React.FC<BrutalistButtonProps> = ({
   
   const variants = {
     // High contrast clean look
-    primary: "bg-white text-black border-white hover:bg-neon-purple hover:text-white hover:border-neon-purple",
-    secondary: "bg-transparent text-white border-white hover:bg-white hover:text-black",
-    outline: "bg-transparent text-neon-purple border-neon-purple hover:bg-neon-purple hover:text-black"
+    primary: "bg-white text-black border-white bg-neon-purple text-white border-neon-purple",
+    secondary: "bg-transparent text-white border-white bg-white text-black",
+    outline: "bg-transparent text-neon-purple border-neon-purple bg-neon-purple text-black"
   };
 
   return (
@@ -27,7 +27,7 @@ export const BrutalistButton: React.FC<BrutalistButtonProps> = ({
       className={`${baseStyles} ${variants[variant]} ${fullWidth ? 'w-full' : ''} ${className}`}
       {...props}
     >
-      <span className="relative z-10 flex items-center justify-center gap-2">{children}</span>
+      <span className="relative z-10 flex items-center justify-center gap-2 p-3 border-black text-black border-2">{children}</span>
     </button>
   );
 };

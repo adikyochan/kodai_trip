@@ -54,7 +54,7 @@ export const Upload: React.FC = () => {
         </div>
 
         <a href={driveLink} target="_blank" rel="noopener noreferrer" className="w-full md:w-auto">
-            <BrutalistButton variant="secondary" className="text-lg md:text-xl px-8 md:px-12 py-4 md:py-6 w-full md:w-auto border-black border-1">
+            <BrutalistButton variant="secondary" className="text-lg md:text-xl px-8 md:px-12 py-4 md:py-6 w-full md:w-auto border border-black-200 border-1">
                 ACCESS_DRIVE <UploadCloud size={24} className="ml-2" />
             </BrutalistButton>
         </a>
